@@ -1,6 +1,6 @@
 # E-Commerce Delivery Timeliness Prediction
 
-Predicting whether an e-commerce shipment will **arrive late** using order, product, and customer-service features. Built end-to-end in a single Jupyter notebook: data cleaning → hypothesis testing → EDA → feature engineering → model selection → hyperparameter tuning → evaluation.
+Predicting whether an e-commerce shipment will **arrive late** using order, product, and customer-service features. I Built an end-to-end in a single Jupyter notebook just not included the deployment: I did data cleaning → hypothesis testing → EDA → feature engineering → model selection → hyperparameter tuning → evaluation.
 
 ## Dataset
 
